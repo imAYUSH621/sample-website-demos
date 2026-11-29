@@ -2,12 +2,12 @@
 # Reproducible tests for customize_demo.py.
 # Usage: bash test_customize_demo.sh [DEMO1.html DEMO2.html]
 # Defaults to the two tested demo files at repository root:
-#   13-nail-salon.html and 14-perfumery.html (run from the repo directory).
+#   5-nail-salon.html and 6-perfumery.html (run from the repo directory).
 # Exits non-zero on the first failed assertion.
 set -u
 cd "$(dirname "$0")"
-NAILS="${1:-13-nail-salon.html}"
-PERFUME="${2:-14-perfumery.html}"
+NAILS="${1:-5-nail-salon.html}"
+PERFUME="${2:-6-perfumery.html}"
 T=$(mktemp -d)
 trap 'rm -rf "$T"' EXIT
 fails=0
@@ -106,6 +106,15 @@ for u in 'javascript:alert(1)' 'https://' 'https://?x' 'http://instagram.com/x' 
   python3 customize_demo.py "$NAILS" "$T/su.json" --check >"$T/su.log" 2>&1; rc=$?
   [ $rc -ne 0 ] && ok "rejected $u" || bad "accepted $u"
 done
+
+say "== 9b. protected segments byte-identical after customization =="
+python3 - "$NAILS" "$T/out_nails.html" <<'PY' && ok "scripts/styles/comments/data URIs byte-identical" || bad "protected segment changed"
+import re, sys
+prot = re.compile(r'(<script\b[^>]*>.*?</script>|<style\b[^>]*>.*?</style>|<!--.*?-->|data:[^"\']*)', re.S | re.I)
+def segs(p):
+    return prot.findall(open(p, encoding='utf-8').read())
+sys.exit(0 if segs(sys.argv[1]) == segs(sys.argv[2]) else 1)
+PY
 
 say "== 9. missing -o without --check: must fail =="
 python3 customize_demo.py "$NAILS" "$T/normal.json" >"$T/noout.log" 2>&1; rc=$?
