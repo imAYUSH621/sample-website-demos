@@ -1,0 +1,19 @@
+{
+  "current_name": "Glaze",
+  "business_name": "Nails by Priya",
+  "phone_display": "+91 98000 12345",
+  "phone_href": "+919800012345",
+  "email": "priya@example.com",
+  "address": "22 M.G. Road, Pune 411001",
+  "social": {
+    "instagram": "https://instagram.com/nailsbypriya"
+  },
+  "hero_video": "priya-salon.mp4",
+  "video_caption": "A look inside the Nails by Priya salon",
+  "photos": {
+    "2": "priya-salon-hero.jpg"
+  },
+  "replace_text": {
+    "From \u00a31,450": "From Rs 1,20,000"
+  }
+}
