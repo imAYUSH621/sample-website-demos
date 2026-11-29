@@ -5,9 +5,10 @@ All demos in this repository are fictional samples. No business, person, review 
 ## Templates (MIT)
 
 - 2-brasserie.html is built from https://github.com/8bsite/restaurant-website-template
+- 4-sample_florist_demo_v2.html is built from https://github.com/8bsite/florist-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo and video credits are in CREDITS_florist.md in this repository.
 - 3-bakehouse.html is built from https://github.com/8bsite/bakery-website-template
 
-Both templates are MIT licensed. The licence text, which applies to the template code, is:
+All three templates are MIT licensed. The licence text, which applies to the template code, is:
 
 ```
 MIT License
@@ -45,7 +46,7 @@ Photos are from Pexels (Pexels licence: free for commercial use, attribution not
 | Slot file | Pexels page | Title |
 |---|---|---|
 | 88ab45f8b2.jpg | https://www.pexels.com/photo/a-plate-with-fish-tomatoes-and-lemon-wedges-17598319/ | A plate with fish, tomatoes and lemon wedges |
-| a1d40a98cc.jpg | https://www.pexels.com/photo/close-up-of-a-cocktail-standing-on-a-bar-counter-20718483/ | Close-up of a Cocktail Standing on a Bar Counter  |
+| a1d40a98cc.jpg | https://www.pexels.com/photo/close-up-of-a-cocktail-standing-on-a-bar-counter-20718483/ | Close-up of a Cocktail Standing on a Bar Counter |
 | 69ca07d548.jpg | https://www.pexels.com/photo/elegant-dining-table-setting-in-modern-style-30047569/ | Elegant Dining Table Setting in Modern Style |
 | a2fcf9fa94.jpg | https://www.pexels.com/photo/plates-with-dinner-a-glass-of-wine-and-a-candle-15733201/ | Plates with Dinner, a Glass of Wine and a Candle |
 | 59010fdf3a.jpg | https://www.pexels.com/photo/refreshing-aperol-spritz-on-sunny-italian-terrace-39215046/ | Refreshing Aperol Spritz on Sunny Italian Terrace |
@@ -64,7 +65,7 @@ Photos are from Pexels (Pexels licence: free for commercial use, attribution not
 | 1f84b869fb.jpg | https://www.pexels.com/photo/artisan-sourdough-bread-on-rustic-wooden-board-30567743/ | Artisan Sourdough Bread on Rustic Wooden Board |
 | 9cb93c4bce.jpg | https://www.pexels.com/photo/close-up-of-clams-in-a-pot-26586517/ | Close up of Clams in a Pot |
 | 63869d6cc8.jpg | https://www.pexels.com/photo/cold-drinks-with-ice-11912776/ | Cold Drinks with Ice |
-| bd39233427.jpg | https://www.pexels.com/photo/cocktail-served-in-a-bar-16806673/ | Cocktail Served in a Bar  |
+| bd39233427.jpg | https://www.pexels.com/photo/cocktail-served-in-a-bar-16806673/ | Cocktail Served in a Bar |
 | 69875c76d3.jpg | https://www.pexels.com/photo/tables-on-restaurant-terrace-18823960/ | Tables on Restaurant Terrace |
 
 ### 3-bakehouse.html
@@ -78,7 +79,7 @@ Photos are from Pexels (Pexels licence: free for commercial use, attribution not
 | 3daede768f.jpg | https://www.pexels.com/photo/rustic-rye-bread-with-sunflower-seeds-30666166/ | Rustic Rye Bread with Sunflower Seeds |
 | e1aefe4dea.jpg | https://www.pexels.com/photo/rustic-almond-croissant-on-vintage-plate-37220627/ | Rustic Almond Croissant on Vintage Plate |
 | 852740431a.jpg | https://www.pexels.com/photo/classic-artisan-baguettes-in-a-basket-30846578/ | Classic Artisan Baguettes in a Basket |
-| 8cf6108701.jpg | https://www.pexels.com/photo/a-box-with-pastry-17244955/ | A Box with Pastry  |
+| 8cf6108701.jpg | https://www.pexels.com/photo/a-box-with-pastry-17244955/ | A Box with Pastry |
 | 8b64ca379c.jpg | https://www.pexels.com/photo/assortment-of-fresh-baked-goods-in-bakery-display-31688651/ | Assortment of Fresh Baked Goods in Bakery Display |
 | 5357d80252.jpg | https://www.pexels.com/photo/croissant-and-coffee-on-a-rustic-wooden-table-30359471/ | Croissant and Coffee on a Rustic Wooden Table |
 | af3e18e9b1.jpg | https://www.pexels.com/photo/freshly-baked-swedish-cinnamon-buns-on-tray-30546464/ | Freshly Baked Swedish Cinnamon Buns on Tray |
@@ -97,4 +98,5 @@ Photos are from Pexels (Pexels licence: free for commercial use, attribution not
 ## Video
 
 - 3-bakehouse.html hero clip: https://www.pexels.com/video/cakes-in-slow-motion-28350374/ (Pexels, free to use).
-- 2-brasserie.html hero clip: Pexels stock clip (chef plating at a counter). Page URL being added.
+- 2-brasserie.html hero clip: https://www.pexels.com/video/chef-plating-gourmet-dish-in-professional-kitchen-39453091/ (Pexels, free to use).
+- 4-sample_florist_demo_v2.html hero clip: https://www.pexels.com/video/a-close-up-of-a-bouquet-of-pink-and-white-flowers-28405760/ (Pexels, free to use).
