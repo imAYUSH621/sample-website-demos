@@ -12,8 +12,9 @@ All demos in this repository are fictional samples. No business, person, review 
 - 5-fitness.html is built from https://github.com/8bsite/fitness-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in 6-CREDITS_fitness.md in this repository.
 - 1-jewelry.html is built from https://github.com/8bsite/jewelry-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in 2-CREDITS_jewelry.md in this repository.
 - 1-home-renovation.html is built from https://github.com/8bsite/home-renovation-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in 2-CREDITS_home-renovation.md in this repository.
+- 3-pilates.html is built from https://github.com/8bsite/pilates-studio-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in 4-CREDITS_pilates.md in this repository.
 
-All seven templates are MIT licensed. The licence text, which applies to the template code, is:
+All eight templates are MIT licensed. The licence text, which applies to the template code, is:
 
 ```
 MIT License
@@ -109,3 +110,4 @@ Photos are from Pexels (Pexels licence: free for commercial use, attribution not
 - 5-fitness.html club clip: https://www.pexels.com/video/close-up-of-dumbbells-6389051/ (Pexels, free to use).
 - 1-jewelry.html bench clip: https://www.pexels.com/video/jeweler-working-on-a-ring-6263749/ (Pexels, free to use).
 - 1-home-renovation.html site clip: https://www.pexels.com/video/male-hands-sawing-piece-of-wood-close-up-5972630/ (Pexels, free to use).
+- 3-pilates.html class clip: https://www.pexels.com/video/people-with-their-legs-in-the-air-6939967/ (Pexels, free to use).
