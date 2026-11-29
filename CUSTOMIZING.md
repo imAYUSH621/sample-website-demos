@@ -20,6 +20,44 @@ So a demo needs an internet connection to look exactly as designed. There is no 
 
 Every section also carries a dark "SAMPLE DEMO" bar, and sample details are flagged with markers like "(sample)", "(SAMPLE)" or "Sample quote". These mark fictional content so a visitor never mistakes the demo for a real business.
 
+## The customization tool (the quick, partial way)
+
+The repository includes a small Python tool, `customize_demo.py`, that replaces the standard contact and name placeholders for you. It is a shortcut, not a full customization: it changes only the fields listed below and deliberately leaves everything else as sample content.
+
+**Prerequisite:** Python 3.8 or newer (no packages to install), a copy of the packed demo file (for example `13-nail-salon.html`), and a small config file describing your business.
+
+**Config file** (save as `my-business.json`, edit the values):
+
+```json
+{
+  "current_name": "Glaze",
+  "business_name": "Nails by Priya",
+  "phone_display": "+91 98000 12345",
+  "phone_href": "+919800012345",
+  "email": "priya@example.com",
+  "address": "22 M.G. Road, Pune 411001",
+  "social": {
+    "instagram": "https://instagram.com/nailsbypriya"
+  }
+}
+```
+
+`current_name` must be the demo's existing fictional name exactly as written on the page (for example "Glaze" or "The Resin Cabinet"). Every other field is optional; leave one out and the tool leaves that placeholder untouched.
+
+**Command:**
+
+```
+python3 customize_demo.py 13-nail-salon.html my-business.json -o my-website.html
+```
+
+The tool prints a report: how many occurrences of each field it replaced, any fields it could not find (a warning, not a failure), and how many "(sample ...)" markers remain.
+
+**What it replaces:** the business name in visible text, the phone number (text and `tel:` link), the email (text and `mailto:` links), the full sample address line, and social-media placeholder links when the demo has them.
+
+**What it never touches:** the booking/contact form (it stays demo-only and sends nothing), prices, opening hours, staff names and biographies, photos, the video, the map, reviews, the SAMPLE DEMO bar, and "(sample ...)" markers other than the address it genuinely replaced. A logo that is split across several elements (for example "The Resin Cabinet" set on three lines) cannot be safely auto-replaced; the tool warns you when it finds one, and you edit that occurrence by hand.
+
+**After running it**, do everything in "How to make one your own" below that the tool did not cover, then run the hosting checks at the end of this guide. The tool was tested against the nail-salon and perfumery demo packs; other demos use the same placeholders, but read the report it prints and check the result yourself rather than assuming.
+
 ## How to make one your own
 
 Open the HTML file in any text editor (Notepad, TextEdit, VS Code). Everything below is search-and-replace or a small edit.
