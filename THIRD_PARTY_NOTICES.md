@@ -339,6 +339,27 @@ Photos are from Pexels (Pexels licence: free for commercial use, attribution not
 | j3_31211181.jpg | https://www.pexels.com/photo/vintage-metal-letterpress-type-with-number-96-31211181/ | Vintage Metal Letterpress Type with Number 96 |
 | cork.jpg | https://www.pexels.com/photo/creative-brainstorming-session-with-sticky-notes-29521529/ | Creative Brainstorming Session with Sticky Notes |
 
+## 1-18-mozambique-bar.html photos
+
+| file | source | title |
+| --- | --- | --- |
+| dj-bw-night.jpg | https://www.pexels.com/photo/16338262/ | DJ Hands on Sound Mixer |
+| exterior-night.jpg | https://www.pexels.com/photo/33379899/ | Moody Night Street Scene with Neon Lights |
+| interior-bar-crowd.jpg | https://www.pexels.com/photo/11692364/ | Bar Interior With Mood Lighting |
+| dj-turntable.jpg | https://www.pexels.com/photo/34780184/ | Vintage Turntable with Vinyl Record Spinning |
+| terrace-night.jpg | https://www.pexels.com/photo/18331431/ | Lanterns and Tables on the Restaurant Terrace |
+| interior-bar-quiet.jpg | https://www.pexels.com/photo/34237347/ | Modern Bar Interior with Wooden Stools and Soft Lighting |
+| exterior-day.jpg | https://www.pexels.com/photo/16346913/ | Empty Chairs and Tables of Cafe |
+| drink-espresso-martini.jpg | https://www.pexels.com/photo/31042724/ | Espresso Martini with Coffee Beans on Dark Wood |
+| menu-flowers.jpg | https://www.pexels.com/photo/8842820/ | Pink Drink in Glass Next to Pink Flowers |
+| drink-pink-coupe.jpg | https://www.pexels.com/photo/33772822/ | Elegant Pink Cocktail with Edible Flower Garnish |
+| bartender-pour.jpg | https://www.pexels.com/photo/9136540/ | A Person Pouring a Drink on Clear Drinking Glass with Ice |
+| crowd-stairs.jpg | https://www.pexels.com/photo/30315845/ | Urban street scene at night with neon lights |
+| dish-wings.jpg | https://www.pexels.com/photo/32067295/ | Delicious Crispy Fried Chicken Wings on Plate |
+| dish-hotdog.jpg | https://www.pexels.com/photo/4113461/ | Close-Up Shot of a Hotdog Sandwich on a White Plate |
+| gin-snacks.jpg | https://www.pexels.com/photo/24869014/ | A table with two plates of food and a drink |
+| drinks-table.jpg | https://www.pexels.com/photo/12645169/ | Friends Drinking Tropical Cocktails |
+
 ## Video
 
 - 3-bakehouse.html hero clip: https://www.pexels.com/video/cakes-in-slow-motion-28350374/ (Pexels, free to use).
@@ -358,3 +379,4 @@ Photos are from Pexels (Pexels licence: free for commercial use, attribution not
 - 6-perfumery.html smoke clip: https://www.pexels.com/video/incense-smoke-on-black-background-38811879/ (Pexels, free to use; creator named on the page: Rafael Minguet Delgado).
 - 1-16-travel-agency.html window-seat clip: https://www.pexels.com/video/scenic-italian-countryside-from-a-train-34158631/ (Pexels, free to use).
 - 1-17-design-studio.html film clip: https://www.pexels.com/video/mesmerizing-abstract-light-trails-video-39930993/ (Pexels, free to use).
+- 1-18-mozambique-bar.html film clip: https://www.pexels.com/video/vinyl-record-spinning-on-turntable-close-up-6462451/ (Pexels, free to use).
