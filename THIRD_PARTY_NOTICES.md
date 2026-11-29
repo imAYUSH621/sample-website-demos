@@ -17,8 +17,9 @@ All demos in this repository are fictional samples. No business, person, review 
 - 10-boutique-hotel.html is built from https://github.com/8bsite/boutique-hotel-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in the 10-boutique-hotel.html table below.
 - 11-brewery.html is built from https://github.com/8bsite/brewery-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in the 11-brewery.html table below.
 - 12-pizzeria.html is built from https://github.com/8bsite/pizzeria-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in the 12-pizzeria.html table below.
+- 13-nail-salon.html is built from https://github.com/8bsite/nail-salon-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in the 13-nail-salon.html table below.
 
-All twelve templates are MIT licensed. The licence text, which applies to the template code, is:
+All thirteen templates are MIT licensed. The licence text, which applies to the template code, is:
 
 ```
 MIT License
@@ -199,6 +200,28 @@ Photos are from Pexels (Pexels licence: free for commercial use, attribution not
 | 17007200.jpg | https://www.pexels.com/photo/x-17007200/ | Illuminated Sign of a Pizza Place  · Free Stock Photo |
 | site.mp4 + poster.jpg | https://www.pexels.com/video/x-4142890/ | A Close-up Shot of a Pizza Cooking Inside an Oven Free Stock Video Footage |
 
+
+### 13-nail-salon.html
+Photos are from Pexels (Pexels licence: free for commercial use, attribution not required). Each page URL below is the observed Pexels page for that photo.
+
+| Slot file | Pexels page | Title |
+|---|---|---|
+| 5871922.jpg | https://www.pexels.com/photo/x-5871922/ | Client receiving a Manicure Treatment · Free Stock Photo |
+| 17010953.jpg | https://www.pexels.com/photo/x-17010953/ | A Hand with Red Painted Nails · Free Stock Photo |
+| 28784006.jpg | https://www.pexels.com/photo/x-28784006/ | Close-Up of Hands with Black Nail Polish · Free Stock Photo |
+| 6940364.jpg | https://www.pexels.com/photo/x-6940364/ | Selective Focus Shot of a Person's Hands With White Nail Polish · Free Stock Photo |
+| 37597491.jpg | https://www.pexels.com/photo/x-37597491/ | Close-up of Woman's Hands with Natural Manicure · Free Stock Photo |
+| 8872288.jpg | https://www.pexels.com/photo/x-8872288/ | Person Hand With Nail Polish · Free Stock Photo |
+| 34871565.jpg | https://www.pexels.com/photo/x-34871565/ | Close-up of Hand with Elegant Red Nail Art · Free Stock Photo |
+| 5237959.jpg | https://www.pexels.com/photo/x-5237959/ | Close-up of Woman Covering Nails with Nail Polish · Free Stock Photo |
+| 13068379.jpg | https://www.pexels.com/photo/x-13068379/ | Panoramic View of Luxury Beauty Salon · Free Stock Photo |
+| 22668324.jpg | https://www.pexels.com/photo/x-22668324/ | Nail Art · Free Stock Photo |
+| 9393757.jpg | https://www.pexels.com/photo/x-9393757/ | Woman Wearing Rings · Free Stock Photo |
+| 17280274.jpg | https://www.pexels.com/photo/x-17280274/ | Manicure on Woman Hands · Free Stock Photo |
+| 13310705.jpg | https://www.pexels.com/photo/x-13310705/ | Close-Up Shot of a Person's Hand with Nail Polish · Free Stock Photo |
+| 19239100.jpg | https://www.pexels.com/photo/x-19239100/ | Woman in a nail salon receiving a manicure by a beautician with nail file · Free Stock Photo |
+| site.mp4 + poster.jpg | https://www.pexels.com/video/x-16117150/ | Manicure Filing Nails Free Stock Video Footage |
+
 ## Video
 
 - 3-bakehouse.html hero clip: https://www.pexels.com/video/cakes-in-slow-motion-28350374/ (Pexels, free to use).
@@ -213,3 +236,4 @@ Photos are from Pexels (Pexels licence: free for commercial use, attribution not
 - 10-boutique-hotel.html breakwater clip: https://www.pexels.com/video/breakwater-made-from-rocks-10715607/ (Pexels, free to use).
 - 11-brewery.html tap clip: https://www.pexels.com/video/x-4718405/ (Pexels, free to use).
 - 12-pizzeria.html oven clip: https://www.pexels.com/video/x-4142890/ (Pexels, free to use).
+- 13-nail-salon.html lamp-side clip: https://www.pexels.com/video/x-16117150/ (Pexels, free to use).
