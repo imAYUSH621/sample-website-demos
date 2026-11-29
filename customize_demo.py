@@ -46,11 +46,40 @@ def main():
     demo_path, cfg_path = args
     if not check and not out:
         die("output path required (-o) unless --check")
-    if out and os.path.abspath(out) == os.path.abspath(demo_path):
-        die("output must be a different file than the input demo")
-    cfg = json.load(open(cfg_path))
+    if out and os.path.realpath(out) == os.path.realpath(demo_path):
+        die("output must be a different file than the input demo (same file, possibly via a symlink)")
+    try:
+        cfg = json.load(open(cfg_path))
+    except (json.JSONDecodeError, OSError) as e:
+        die(f"cannot read config: {e}")
+    if not isinstance(cfg, dict):
+        die("config must be a JSON object")
     doc = open(demo_path, encoding='utf-8').read()
     report, warnings = [], []
+
+    # Protected segments: <script>, <style>, HTML comments and data: URIs.
+    # Embedded base64 assets can contain ANY letter sequence, so EVERY
+    # substitution below (not just the name) is confined to visible markup;
+    # replacing inside scripts, styles or assets could corrupt the page.
+    protected = re.compile(
+        r'(<script\b[^>]*>.*?</script>|<style\b[^>]*>.*?</style>|<!--.*?-->|data:[^"\']*)',
+        re.S | re.I)
+
+    def replace_unprotected(document, pattern, repl, literal=False):
+        """Replace only outside protected segments. Returns (new_doc, count)."""
+        parts = protected.split(document)
+        n = 0
+        rx = None if literal else pattern
+        for i in range(0, len(parts), 2):  # odd indices are protected
+            if literal:
+                c = parts[i].count(pattern)
+                if c:
+                    n += c
+                    parts[i] = parts[i].replace(pattern, repl)
+            else:
+                parts[i], c = rx.subn(repl, parts[i])
+                n += c
+        return ''.join(parts), n
 
     def esc_text(s): return html.escape(s, quote=True)  # safe in text AND attribute contexts; renders identically in text
     def esc_attr(s): return html.escape(s, quote=True)
@@ -66,20 +95,10 @@ def main():
     if new:
         if cur not in doc:
             die(f"current_name {cur!r} not found in {demo_path} - wrong demo or typo?")
-        protected = re.compile(
-            r'(<script\b[^>]*>.*?</script>|<style\b[^>]*>.*?</style>|<!--.*?-->|data:[^"\']*)',
-            re.S | re.I)
-        parts = protected.split(doc)
-        n = 0
-        for i in range(0, len(parts), 2):  # odd indices are the protected segments
-            c = parts[i].count(cur)
-            if c:
-                n += c
-                parts[i] = parts[i].replace(cur, esc_text(new))
+        doc, n = replace_unprotected(doc, cur, esc_text(new), literal=True)
         if n == 0:
             die(f"{cur!r} appears only inside protected segments (scripts/assets); refusing to replace")
-        doc = ''.join(parts)
-        report.append(f"business name: {n} visible occurrence(s) of {cur!r} -> {new!r} (scripts/styles/data URIs untouched)")
+        report.append(f"business name: {n} exact-string occurrence(s) of {cur!r} -> {new!r} in visible markup (scripts/styles/data URIs untouched)")
         # segmented occurrences (logo split across elements) cannot be safely
         # replaced without breaking the layout - detect and report them
         words = [re.escape(w) for w in cur.split()]
@@ -96,12 +115,10 @@ def main():
             die("phone_display and phone_href must be given together")
         if not re.fullmatch(r'\+\d{6,15}', ph):
             die("phone_href must be digits with a leading + (6-15 digits)")
-        n1 = doc.count('+00 000 000 0000')
-        n2 = doc.count('tel:+000000000000')
+        doc, n1 = replace_unprotected(doc, '+00 000 000 0000', esc_text(pd), literal=True)
+        doc, n2 = replace_unprotected(doc, 'tel:+000000000000', 'tel:' + ph, literal=True)
         if n1 + n2 == 0:
             warnings.append("no standard phone placeholder found; phone not changed")
-        doc = doc.replace('+00 000 000 0000', esc_text(pd))
-        doc = doc.replace('tel:+000000000000', 'tel:' + ph)
         report.append(f"phone: {n1} display + {n2} link occurrence(s) replaced")
 
     # --- email ---
@@ -109,12 +126,10 @@ def main():
     if em:
         if not re.fullmatch(r'[^@\s<>"]+@[^@\s<>"]+\.[^@\s<>"]+', em):
             die("email looks invalid")
-        n1 = len(re.findall(r'(?<!mailto:)hello@example\.invalid', doc))
-        n2 = doc.count('mailto:hello@example.invalid')
+        doc, n2 = replace_unprotected(doc, 'mailto:hello@example.invalid', 'mailto:' + urllib.parse.quote(em, safe='@.'), literal=True)
+        doc, n1 = replace_unprotected(doc, re.compile(r'(?<!mailto:)hello@example\.invalid'), lambda m: esc_text(em))
         if n1 + n2 == 0:
             warnings.append("no standard email placeholder found; email not changed")
-        doc = doc.replace('mailto:hello@example.invalid', 'mailto:' + urllib.parse.quote(em, safe='@.'))
-        doc = re.sub(r'(?<!mailto:)hello@example\.invalid', esc_text(em), doc)
         report.append(f"email: {n1} text + {n2} mailto occurrence(s) replaced")
 
     # --- address ---
@@ -122,22 +137,24 @@ def main():
     if ad:
         # replace the full sample address line including its marker
         pat = re.compile(r'14 Example Street(?:(?!\(sample address\))[\s\S]){0,80}?\(sample address\)')
-        n = len(pat.findall(doc))
+        doc, n = replace_unprotected(doc, pat, lambda m: esc_text(ad))
         if n == 0:
             warnings.append("no '14 Example Street ... (sample address)' placeholder found; address not changed")
-        doc = pat.sub(lambda m: esc_text(ad), doc)
+        else:
+            warnings.append("only the address line itself was replaced; nearby location copy (directions, neighbourhood names, 'find us' text) still describes the sample location - read the contact/visit section and edit it manually")
         report.append(f"address: {n} sample address line(s) replaced (its '(sample address)' marker went with it)")
 
     # --- social links (only obvious placeholder targets) ---
     soc = cfg.get('social') or {}
+    if not isinstance(soc, dict):
+        die("social must be a JSON object of network -> https URL")
     for net, url in soc.items():
-        if not re.fullmatch(r'https://[^"<>\s]+', url):
-            die(f"social.{net} must be an https:// URL")
+        parsed = urllib.parse.urlparse(url) if isinstance(url, str) else None
+        if not parsed or parsed.scheme != 'https' or not parsed.netloc:
+            die(f"social.{net} must be an https:// URL with a host")
         # replace only empty/example social hrefs
-        n = 0
-        for pat in (r'href="https://(?:www\.)?' + re.escape(net) + r'\.com/?"',):
-            n += len(re.findall(pat, doc))
-            doc = re.sub(pat, 'href="' + esc_attr(url) + '"', doc)
+        pat = re.compile(r'href="https://(?:www\.)?' + re.escape(net) + r'\.com/?"')
+        doc, n = replace_unprotected(doc, pat, 'href="' + esc_attr(url) + '"')
         if n:
             report.append(f"social {net}: {n} placeholder link(s) -> {url}")
         else:
@@ -150,8 +167,8 @@ def main():
     remaining = len(re.findall(r'\(sample', doc))
     checks.append(('sample markers preserved', remaining > 0))
     if new:
-        unprotected_left = protected.split(doc)[::2] if new else []
-        checks.append(('old name fully replaced in visible markup', all(cur not in p for p in unprotected_left)))
+        unprotected_left = protected.split(doc)[::2]
+        checks.append((f"every exact-string occurrence of {cur!r} in visible markup replaced (occurrences split across elements, e.g. a logo, are reported separately above)", all(cur not in p for p in unprotected_left)))
     for label, ok in checks:
         report.append(('PASS ' if ok else 'FAIL ') + label)
         if not ok:
