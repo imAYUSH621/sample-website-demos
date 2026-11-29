@@ -9,8 +9,9 @@ All demos in this repository are fictional samples. No business, person, review 
 - 3-bakehouse.html is built from https://github.com/8bsite/bakery-website-template
 
 - 2-veterinary.html is built from https://github.com/8bsite/veterinary-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in 3-CREDITS_veterinary.md in this repository.
+- 5-fitness.html is built from https://github.com/8bsite/fitness-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in 6-CREDITS_fitness.md in this repository.
 
-All four templates are MIT licensed. The licence text, which applies to the template code, is:
+All five templates are MIT licensed. The licence text, which applies to the template code, is:
 
 ```
 MIT License
@@ -103,3 +104,4 @@ Photos are from Pexels (Pexels licence: free for commercial use, attribution not
 - 2-brasserie.html hero clip: https://www.pexels.com/video/chef-plating-gourmet-dish-in-professional-kitchen-39453091/ (Pexels, free to use).
 - 4-sample_florist_demo_v2.html hero clip: https://www.pexels.com/video/a-close-up-of-a-bouquet-of-pink-and-white-flowers-28405760/ (Pexels, free to use).
 - 2-veterinary.html clinic clip: https://www.pexels.com/video/small-dog-being-examined-6234581/ (Pexels, free to use; creator named on the page: Tima Miroshnichenko).
+- 5-fitness.html club clip: https://www.pexels.com/video/close-up-of-dumbbells-6389051/ (Pexels, free to use).
