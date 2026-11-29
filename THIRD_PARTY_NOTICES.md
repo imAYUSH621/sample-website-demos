@@ -213,6 +213,82 @@ Photos are from Pexels (Pexels licence: free for commercial use, attribution not
 | 83399efe7d.jpg | https://www.pexels.com/photo/refreshing-aperitifs-at-sardinian-cafe-terrace-38811451/ | Refreshing Aperitifs at Sardinian Cafe Terrace |
 | 03b4b46876.jpg | https://www.pexels.com/photo/wine-in-glasses-11217816/ | Wine in Glasses |
 | 1e6c450b9d.jpg | https://www.pexels.com/photo/tables-in-a-restaurant-on-a-terrace-with-the-view-of-the-port-at-sunset-18664734/ | Tables in a Restaurant on a Terrace with the View of the Port at Sunset |
+
+All demos in this repository are fictional samples. No business, person, review or result shown is real.
+
+## Templates (MIT)
+
+- 2-brasserie.html is built from https://github.com/8bsite/restaurant-website-template
+- 4-sample_florist_demo_v2.html is built from https://github.com/8bsite/florist-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo and video credits are in 5-CREDITS_florist.md in this repository.
+- 3-bakehouse.html is built from https://github.com/8bsite/bakery-website-template
+
+- 2-veterinary.html is built from https://github.com/8bsite/veterinary-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in 3-CREDITS_veterinary.md in this repository.
+- 5-fitness.html is built from https://github.com/8bsite/fitness-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in 6-CREDITS_fitness.md in this repository.
+- 1-jewelry.html is built from https://github.com/8bsite/jewelry-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in 2-CREDITS_jewelry.md in this repository.
+- 1-home-renovation.html is built from https://github.com/8bsite/home-renovation-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in 2-CREDITS_home-renovation.md in this repository.
+- 3-pilates.html is built from https://github.com/8bsite/pilates-studio-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in 4-CREDITS_pilates.md in this repository.
+- 2-interior.html is built from https://github.com/8bsite/interior-design-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in 3-CREDITS_interior-design.md in this repository.
+- 10-boutique-hotel.html is built from https://github.com/8bsite/boutique-hotel-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in the 10-boutique-hotel.html table below.
+- 11-brewery.html is built from https://github.com/8bsite/brewery-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in the 11-brewery.html table below.
+- 12-pizzeria.html is built from https://github.com/8bsite/pizzeria-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in the 12-pizzeria.html table below.
+- 5-nail-salon.html (also served at the older path 13-nail-salon.html with identical photos) is built from https://github.com/8bsite/nail-salon-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in the 5-nail-salon.html table below.
+- 6-perfumery.html (also served at the older path 14-perfumery.html with identical photos) is built from https://github.com/8bsite/perfumery-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in the 6-perfumery.html table below.
+- 7-7-wedding-planner.html is built from https://github.com/8bsite/wedding-planner-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in the 7-7-wedding-planner.html table below.
+- 1-16-travel-agency.html is built from https://github.com/8bsite/travel-agency-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in the 1-16-travel-agency.html table below.
+- 1-17-design-studio.html is built from https://github.com/8bsite/design-studio-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in the 1-17-design-studio.html table below.
+- 1-18-mozambique-bar.html is built from the mozambique-bar template (MIT licence; Copyright (c) 2026 Parish Khan). Its photo credits are in the 1-18-mozambique-bar.html table below.
+- 1-19-dentist.html is built from https://github.com/Stephen-Psaradellis/dentist-website-template (MIT licence; Copyright (c) 2026 Stephen Psaradellis). Its photo credits are in the 1-19-dentist.html table below.
+
+All nineteen templates are MIT licensed. The licence text, which applies to the template code, is:
+
+```
+MIT License
+
+Copyright (c) 2026 8B (https://8b.com)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+Fonts are served from Google Fonts under the SIL Open Font License 1.1 (Bricolage Grotesque, Host Grotesk, Playpen Sans and others named in each template's CREDITS.md).
+
+## Photos
+
+Photos embedded in the demos are from Pexels (free to use, attribution not required). Each page URL below is the Pexels page found for that photo.
+
+### 2-brasserie.html
+Photos are from Pexels (Pexels licence: free for commercial use, attribution not required). Each page URL below is the observed Pexels page for that photo.
+
+| Slot file | Pexels page | Title |
+|---|---|---|
+| 88ab45f8b2.jpg | https://www.pexels.com/photo/a-plate-with-fish-tomatoes-and-lemon-wedges-17598319/ | A plate with fish, tomatoes and lemon wedges |
+| a1d40a98cc.jpg | https://www.pexels.com/photo/close-up-of-a-cocktail-standing-on-a-bar-counter-20718483/ | Close-up of a Cocktail Standing on a Bar Counter |
+| 69ca07d548.jpg | https://www.pexels.com/photo/elegant-dining-table-setting-in-modern-style-30047569/ | Elegant Dining Table Setting in Modern Style |
+| a2fcf9fa94.jpg | https://www.pexels.com/photo/plates-with-dinner-a-glass-of-wine-and-a-candle-15733201/ | Plates with Dinner, a Glass of Wine and a Candle |
+| 59010fdf3a.jpg | https://www.pexels.com/photo/refreshing-aperol-spritz-on-sunny-italian-terrace-39215046/ | Refreshing Aperol Spritz on Sunny Italian Terrace |
+| 89e723e76c.jpg | https://www.pexels.com/photo/elegant-table-setting-with-wine-glasses-38773978/ | Elegant Table Setting with Wine Glasses |
+| 0fb0d91663.jpg | https://www.pexels.com/photo/cozy-restaurant-interior-with-elegant-table-setting-36028724/ | Cozy Restaurant Interior with Elegant Table Setting |
+| 5beb944312.jpg | https://www.pexels.com/photo/lighted-candle-near-wine-glasses-on-a-table-6154067/ | Lighted Candle Near Wine Glasses on a Table |
+| 2031d9fcc0.jpg | https://www.pexels.com/photo/fresh-mussels-on-ice-with-lemon-and-white-wine-30910202/ | Fresh Mussels on Ice with Lemon and White Wine |
+| 5cda88b1a8.jpg | https://www.pexels.com/photo/clear-glass-cup-with-coffee-8243689/ | Clear Glass Cup With Coffee |
+| 83399efe7d.jpg | https://www.pexels.com/photo/refreshing-aperitifs-at-sardinian-cafe-terrace-38811451/ | Refreshing Aperitifs at Sardinian Cafe Terrace |
+| 03b4b46876.jpg | https://www.pexels.com/photo/wine-in-glasses-11217816/ | Wine in Glasses |
+| 1e6c450b9d.jpg | https://www.pexels.com/photo/tables-in-a-restaurant-on-a-terrace-with-the-view-of-the-port-at-sunset-18664734/ | Tables in a Restaurant on a Terrace with the View of the Port at Sunset |
 | 6a402832ca.jpg | https://www.pexels.com/photo/plate-with-pasta-on-the-table-4518888/ | Plate with Pasta on the Table |
 | 1cc1ac8b32.jpg | https://www.pexels.com/photo/grilled-fish-with-lemon-on-a-metal-platter-30946356/ | Grilled Fish with Lemon on a Metal Platter |
 | 9bced109c6.jpg | https://www.pexels.com/photo/fresh-tomato-and-burrata-salad-top-view-32981292/ | Fresh Tomato and Burrata Salad Top View |
