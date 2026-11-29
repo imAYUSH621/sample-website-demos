@@ -5,7 +5,7 @@ All demos in this repository are fictional samples. No business, person, review 
 ## Templates (MIT)
 
 - 2-brasserie.html is built from https://github.com/8bsite/restaurant-website-template
-- 4-sample_florist_demo_v2.html is built from https://github.com/8bsite/florist-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo and video credits are in CREDITS_florist.md in this repository.
+- 4-sample_florist_demo_v2.html is built from https://github.com/8bsite/florist-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo and video credits are in 5-CREDITS_florist.md in this repository.
 - 3-bakehouse.html is built from https://github.com/8bsite/bakery-website-template
 
 All three templates are MIT licensed. The licence text, which applies to the template code, is:
