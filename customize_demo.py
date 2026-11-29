@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""customize_demo.py - user-safe placeholder customization for packed sample demos.
+"""customize_demo.py v2 - user-safe placeholder customization (legacy + data-cz marker packs) for packed sample demos.
 
 Scope (deliberately narrow): replaces ONLY the standardized contact/name/social
 placeholders that the demo packs share:
@@ -117,6 +117,10 @@ def main():
             die("phone_href must be digits with a leading + (6-15 digits)")
         doc, n1 = replace_unprotected(doc, '+00 000 000 0000', esc_text(pd), literal=True)
         doc, n2 = replace_unprotected(doc, 'tel:+000000000000', 'tel:' + ph, literal=True)
+        # migrated packs: inert placeholder link marked data-cz="phone"
+        phone_marker = re.compile(r'(<a\b[^>]*?)href="#"(?=[^>]*data-cz="phone")')
+        doc, n3 = replace_unprotected(doc, phone_marker, lambda m: m.group(1) + 'href="tel:' + esc_attr(ph) + '"')
+        n2 += n3
         if n1 + n2 == 0:
             warnings.append("no standard phone placeholder found; phone not changed")
         report.append(f"phone: {n1} display + {n2} link occurrence(s) replaced")
@@ -135,11 +139,15 @@ def main():
     # --- address ---
     ad = cfg.get('address')
     if ad:
-        # replace the full sample address line including its marker
+        # migrated packs: one-level element carrying data-cz="address"
+        mpat = re.compile(r'(<[a-zA-Z]+[^>]*data-cz="address"[^>]*>)[\s\S]*?(</[a-zA-Z]+>)')
+        doc, nm = replace_unprotected(doc, mpat, lambda m: m.group(1) + esc_text(ad) + m.group(2))
+        # legacy packs: replace the full sample address line including its marker
         pat = re.compile(r'14 Example Street(?:(?!\(sample address\))[\s\S]){0,80}?\(sample address\)')
         doc, n = replace_unprotected(doc, pat, lambda m: esc_text(ad))
+        n += nm
         if n == 0:
-            warnings.append("no '14 Example Street ... (sample address)' placeholder found; address not changed")
+            warnings.append("no address placeholder found (neither data-cz=\"address\" nor '14 Example Street ... (sample address)'); address not changed")
         else:
             warnings.append("only the address line itself was replaced; nearby location copy (directions, neighbourhood names, 'find us' text) still describes the sample location - read the contact/visit section and edit it manually")
         report.append(f"address: {n} sample address line(s) replaced (its '(sample address)' marker went with it)")
@@ -155,15 +163,33 @@ def main():
         # replace only empty/example social hrefs
         pat = re.compile(r'href="https://(?:www\.)?' + re.escape(net) + r'\.com/?"')
         doc, n = replace_unprotected(doc, pat, 'href="' + esc_attr(url) + '"')
+        pat2 = re.compile(r'(<a\b[^>]*?)href="#"(?=[^>]*data-cz="social-' + re.escape(net) + r'")')
+        doc, n2 = replace_unprotected(doc, pat2, lambda m: m.group(1) + 'href="' + esc_attr(url) + '"')
+        n += n2
         if n:
             report.append(f"social {net}: {n} placeholder link(s) -> {url}")
         else:
             warnings.append(f"social {net}: no placeholder link found in this demo; skipped")
 
+    # --- map (migrated packs only; legacy live embeds are not touched) ---
+    mq = cfg.get('map_query')
+    if mq:
+        src_url = 'https://www.google.com/maps?q=' + urllib.parse.quote_plus(mq) + '&output=embed'
+        frame = '<iframe src="' + esc_attr(src_url) + '" style="border:0" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="Map: ' + esc_attr(mq) + '"></iframe>'
+        link_pat = re.compile(r'(<a\b[^>]*?)href="#"(?=[^>]*data-cz="map")')
+        doc, nl = replace_unprotected(doc, link_pat, lambda m: m.group(1) + 'href="https://www.google.com/maps?q=' + urllib.parse.quote_plus(mq) + '"')
+        mpat2 = re.compile(r'<((?!a\b)[a-zA-Z]+)(?![^>]*<)[^>]*data-cz="map"[^>]*>[\s\S]*?</\1>')
+        doc, n = replace_unprotected(doc, mpat2, lambda m: frame)
+        n += nl
+        if n:
+            report.append(f"map: {n} sample map placeholder(s) -> live map for {mq!r}")
+        else:
+            warnings.append('map_query given but no data-cz="map" placeholder found; map not changed')
+
     # --- safety verification ---
     checks = []
     checks.append(('SAMPLE DEMO bar kept', 'SAMPLE DEMO' in doc))
-    checks.append(('demo-only form wording kept', 'Demo only' in doc))
+    checks.append(('demo-only form wording kept', ('Demo only' in doc) or ('הדגמה בלבד' in doc)))
     remaining = len(re.findall(r'\(sample', doc))
     checks.append(('sample markers preserved', remaining > 0))
     if new:
