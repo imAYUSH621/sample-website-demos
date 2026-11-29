@@ -1,6 +1,6 @@
 # Customizing your website demos
 
-Each demo in this library is a **single HTML file** you can copy, host and adapt. There is **no settings file, admin panel or config system**: customizing means editing the HTML file directly, as described below. If you are not comfortable editing HTML, hand the file to whoever maintains your website; everything here is standard editing they will know.
+Each demo in this library is a **single HTML file** you can copy, host and adapt. There is **no admin panel**: customizing means editing the HTML file directly, as described below. For the standard placeholders (business name, phone, email, address, social links) there is also a small Python tool that does that first pass for you, covered in the next section; everything else is still manual editing. If you are not comfortable editing HTML, hand the file to whoever maintains your website; everything here is standard editing they will know.
 
 The demos live at https://imayush621.github.io/sample-website-demos/ and the files are in https://github.com/imAYUSH621/sample-website-demos (open any file, then use the download button).
 
@@ -18,7 +18,7 @@ Loaded from outside services each time the page is viewed:
 
 So a demo needs an internet connection to look exactly as designed. There is no offline guarantee.
 
-Every section also carries a dark "SAMPLE DEMO" bar, and sample details are flagged with markers like "(sample)", "(SAMPLE)" or "Sample quote". These mark fictional content so a visitor never mistakes the demo for a real business.
+Each page opens with a dark "SAMPLE DEMO" bar across the top, and sample details are flagged with markers like "(sample)", "(SAMPLE)" or "Sample quote". These mark fictional content so a visitor never mistakes the demo for a real business.
 
 ## The customization tool (the quick, partial way)
 
@@ -50,13 +50,13 @@ The repository includes a small Python tool, `customize_demo.py`, that replaces 
 python3 customize_demo.py 13-nail-salon.html my-business.json -o my-website.html
 ```
 
-The tool prints a report: how many occurrences of each field it replaced, any fields it could not find (a warning, not a failure), and how many "(sample ...)" markers remain.
+The tool prints a report: how many occurrences of each field it replaced, any fields it could not find (a warning, not a failure), and how many "(sample ...)" markers remain. Substitutions are designed to stay in visible page text and skip scripts, stylesheets, comments and embedded assets. In the two tested demo packs, every substitution left the page's code and media intact (the test script verifies this); because the tool edits by pattern-matching, treat that as tested behaviour on those packs, not a guarantee on every file. A test script, `test_customize_demo.sh`, ships alongside it so you can re-run those tests yourself: `bash test_customize_demo.sh` from the repository directory.
 
 **What it replaces:** the business name in visible text, the phone number (text and `tel:` link), the email (text and `mailto:` links), the full sample address line, and social-media placeholder links when the demo has them.
 
-**What it never touches:** the booking/contact form (it stays demo-only and sends nothing), prices, opening hours, staff names and biographies, photos, the video, the map, reviews, the SAMPLE DEMO bar, and "(sample ...)" markers other than the address it genuinely replaced. A logo that is split across several elements (for example "The Resin Cabinet" set on three lines) cannot be safely auto-replaced; the tool warns you when it finds one, and you edit that occurrence by hand.
+**What it never touches:** the booking/contact form (it stays demo-only and sends nothing), prices, opening hours, staff names and biographies, photos, the video, the map, reviews, the SAMPLE DEMO bar, and "(sample ...)" markers other than the address it genuinely replaced. It also does not touch the wording around the address: directions, neighbourhood names and "find us" copy still describe the sample location, and the tool warns you about this when it replaces an address. A logo that is split across several elements (for example "The Resin Cabinet" set on three lines) cannot be safely auto-replaced; the tool warns you when it finds one, and you edit that occurrence by hand.
 
-**After running it**, do everything in "How to make one your own" below that the tool did not cover, then run the hosting checks at the end of this guide. The tool was tested against the nail-salon and perfumery demo packs; other demos use the same placeholders, but read the report it prints and check the result yourself rather than assuming.
+**After running it**, do everything in "How to make one your own" below that the tool did not cover, then run the hosting checks at the end of this guide. The tool was tested against the nail-salon and perfumery demo packs only. All other demos are UNTESTED with it: it may find fewer placeholders or none, so read the report it prints and check the result yourself rather than assuming it worked.
 
 ## How to make one your own
 
