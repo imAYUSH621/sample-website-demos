@@ -10,8 +10,9 @@ All demos in this repository are fictional samples. No business, person, review 
 
 - 2-veterinary.html is built from https://github.com/8bsite/veterinary-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in 3-CREDITS_veterinary.md in this repository.
 - 5-fitness.html is built from https://github.com/8bsite/fitness-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in 6-CREDITS_fitness.md in this repository.
+- 1-jewelry.html is built from https://github.com/8bsite/jewelry-website-template (same MIT licence and notice as below; Copyright (c) 2026 8B). Its photo credits are in 2-CREDITS_jewelry.md in this repository.
 
-All five templates are MIT licensed. The licence text, which applies to the template code, is:
+All six templates are MIT licensed. The licence text, which applies to the template code, is:
 
 ```
 MIT License
@@ -105,3 +106,4 @@ Photos are from Pexels (Pexels licence: free for commercial use, attribution not
 - 4-sample_florist_demo_v2.html hero clip: https://www.pexels.com/video/a-close-up-of-a-bouquet-of-pink-and-white-flowers-28405760/ (Pexels, free to use).
 - 2-veterinary.html clinic clip: https://www.pexels.com/video/small-dog-being-examined-6234581/ (Pexels, free to use; creator named on the page: Tima Miroshnichenko).
 - 5-fitness.html club clip: https://www.pexels.com/video/close-up-of-dumbbells-6389051/ (Pexels, free to use).
+- 1-jewelry.html bench clip: https://www.pexels.com/video/jeweler-working-on-a-ring-6263749/ (Pexels, free to use).
