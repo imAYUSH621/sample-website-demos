@@ -24,7 +24,7 @@ Each page opens with a dark "SAMPLE DEMO" bar across the top, and sample details
 
 The repository includes a small Python tool, `customize_demo.py`, that replaces the standard contact and name placeholders for you. It is a shortcut, not a full customization: it changes only the fields listed below and deliberately leaves everything else as sample content.
 
-**Prerequisite:** Python 3.8 or newer (no packages to install), a copy of the packed demo file (for example `13-nail-salon.html`), and a small config file describing your business.
+**Prerequisite:** Python 3.8 or newer (no packages to install), a copy of the packed demo file (for example `5-nail-salon.html`), and a small config file describing your business.
 
 **Config file** (save as `my-business.json`, edit the values):
 
@@ -47,7 +47,7 @@ The repository includes a small Python tool, `customize_demo.py`, that replaces 
 **Command:**
 
 ```
-python3 customize_demo.py 13-nail-salon.html my-business.json -o my-website.html
+python3 customize_demo.py 5-nail-salon.html my-business.json -o my-website.html
 ```
 
 The tool prints a report: how many occurrences of each field it replaced, any fields it could not find (a warning, not a failure), and how many "(sample ...)" markers remain. Substitutions are designed to stay in visible page text and skip scripts, stylesheets, comments and embedded assets. In the two tested demo packs, every substitution left the page's code and media intact (the test script verifies this); because the tool edits by pattern-matching, treat that as tested behaviour on those packs, not a guarantee on every file. A test script, `test_customize_demo.sh`, ships alongside it so you can re-run those tests yourself: `bash test_customize_demo.sh` from the repository directory.
