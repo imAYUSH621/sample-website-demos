@@ -1,0 +1,100 @@
+# Third-party notices
+
+All demos in this repository are fictional samples. No business, person, review or result shown is real.
+
+## Templates (MIT)
+
+- 2-brasserie.html is built from https://github.com/8bsite/restaurant-website-template
+- 3-bakehouse.html is built from https://github.com/8bsite/bakery-website-template
+
+Both templates are MIT licensed. The licence text, which applies to the template code, is:
+
+```
+MIT License
+
+Copyright (c) 2026 8B (https://8b.com)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+Fonts are served from Google Fonts under the SIL Open Font License 1.1 (Bricolage Grotesque, Host Grotesk, Playpen Sans and others named in each template's CREDITS.md).
+
+## Photos
+
+Photos embedded in the demos are from Pexels (free to use, attribution not required). Each page URL below is the Pexels page found for that photo.
+
+### 2-brasserie.html
+Photos are from Pexels (Pexels licence: free for commercial use, attribution not required). Each page URL below is the observed Pexels page for that photo.
+
+| Slot file | Pexels page | Title |
+|---|---|---|
+| 88ab45f8b2.jpg | https://www.pexels.com/photo/a-plate-with-fish-tomatoes-and-lemon-wedges-17598319/ | A plate with fish, tomatoes and lemon wedges |
+| a1d40a98cc.jpg | https://www.pexels.com/photo/close-up-of-a-cocktail-standing-on-a-bar-counter-20718483/ | Close-up of a Cocktail Standing on a Bar Counter  |
+| 69ca07d548.jpg | https://www.pexels.com/photo/elegant-dining-table-setting-in-modern-style-30047569/ | Elegant Dining Table Setting in Modern Style |
+| a2fcf9fa94.jpg | https://www.pexels.com/photo/plates-with-dinner-a-glass-of-wine-and-a-candle-15733201/ | Plates with Dinner, a Glass of Wine and a Candle |
+| 59010fdf3a.jpg | https://www.pexels.com/photo/refreshing-aperol-spritz-on-sunny-italian-terrace-39215046/ | Refreshing Aperol Spritz on Sunny Italian Terrace |
+| 89e723e76c.jpg | https://www.pexels.com/photo/elegant-table-setting-with-wine-glasses-38773978/ | Elegant Table Setting with Wine Glasses |
+| 0fb0d91663.jpg | https://www.pexels.com/photo/cozy-restaurant-interior-with-elegant-table-setting-36028724/ | Cozy Restaurant Interior with Elegant Table Setting |
+| 5beb944312.jpg | https://www.pexels.com/photo/lighted-candle-near-wine-glasses-on-a-table-6154067/ | Lighted Candle Near Wine Glasses on a Table |
+| 2031d9fcc0.jpg | https://www.pexels.com/photo/fresh-mussels-on-ice-with-lemon-and-white-wine-30910202/ | Fresh Mussels on Ice with Lemon and White Wine |
+| 5cda88b1a8.jpg | https://www.pexels.com/photo/clear-glass-cup-with-coffee-8243689/ | Clear Glass Cup With Coffee |
+| 83399efe7d.jpg | https://www.pexels.com/photo/refreshing-aperitifs-at-sardinian-cafe-terrace-38811451/ | Refreshing Aperitifs at Sardinian Cafe Terrace |
+| 03b4b46876.jpg | https://www.pexels.com/photo/wine-in-glasses-11217816/ | Wine in Glasses |
+| 1e6c450b9d.jpg | https://www.pexels.com/photo/tables-in-a-restaurant-on-a-terrace-with-the-view-of-the-port-at-sunset-18664734/ | Tables in a Restaurant on a Terrace with the View of the Port at Sunset |
+| 6a402832ca.jpg | https://www.pexels.com/photo/plate-with-pasta-on-the-table-4518888/ | Plate with Pasta on the Table |
+| 1cc1ac8b32.jpg | https://www.pexels.com/photo/grilled-fish-with-lemon-on-a-metal-platter-30946356/ | Grilled Fish with Lemon on a Metal Platter |
+| 9bced109c6.jpg | https://www.pexels.com/photo/fresh-tomato-and-burrata-salad-top-view-32981292/ | Fresh Tomato and Burrata Salad Top View |
+| 1cc9249fef.jpg | https://www.pexels.com/photo/delicious-lemon-tart-on-pink-background-with-fresh-lemons-31111197/ | Delicious Lemon Tart on Pink Background with Fresh Lemons |
+| 1f84b869fb.jpg | https://www.pexels.com/photo/artisan-sourdough-bread-on-rustic-wooden-board-30567743/ | Artisan Sourdough Bread on Rustic Wooden Board |
+| 9cb93c4bce.jpg | https://www.pexels.com/photo/close-up-of-clams-in-a-pot-26586517/ | Close up of Clams in a Pot |
+| 63869d6cc8.jpg | https://www.pexels.com/photo/cold-drinks-with-ice-11912776/ | Cold Drinks with Ice |
+| bd39233427.jpg | https://www.pexels.com/photo/cocktail-served-in-a-bar-16806673/ | Cocktail Served in a Bar  |
+| 69875c76d3.jpg | https://www.pexels.com/photo/tables-on-restaurant-terrace-18823960/ | Tables on Restaurant Terrace |
+
+### 3-bakehouse.html
+Photos are from Pexels (Pexels licence: free for commercial use, attribution not required). Each page URL below is the observed Pexels page for that photo.
+
+| Slot file | Pexels page | Title |
+|---|---|---|
+| 81d86336b0.jpg | https://www.pexels.com/photo/rustic-artisan-sourdough-bread-on-wooden-board-30632199/ | Rustic Artisan Sourdough Bread on Wooden Board |
+| d7a672bf3c.jpg | https://www.pexels.com/photo/croissant-on-plate-14252812/ | Croissant on Plate |
+| ce9c118a97.jpg | https://www.pexels.com/photo/a-cinnamon-roll-with-caramel-and-icing-on-top-27969875/ | A cinnamon roll with caramel and icing on top |
+| 3daede768f.jpg | https://www.pexels.com/photo/rustic-rye-bread-with-sunflower-seeds-30666166/ | Rustic Rye Bread with Sunflower Seeds |
+| e1aefe4dea.jpg | https://www.pexels.com/photo/rustic-almond-croissant-on-vintage-plate-37220627/ | Rustic Almond Croissant on Vintage Plate |
+| 852740431a.jpg | https://www.pexels.com/photo/classic-artisan-baguettes-in-a-basket-30846578/ | Classic Artisan Baguettes in a Basket |
+| 8cf6108701.jpg | https://www.pexels.com/photo/a-box-with-pastry-17244955/ | A Box with Pastry  |
+| 8b64ca379c.jpg | https://www.pexels.com/photo/assortment-of-fresh-baked-goods-in-bakery-display-31688651/ | Assortment of Fresh Baked Goods in Bakery Display |
+| 5357d80252.jpg | https://www.pexels.com/photo/croissant-and-coffee-on-a-rustic-wooden-table-30359471/ | Croissant and Coffee on a Rustic Wooden Table |
+| af3e18e9b1.jpg | https://www.pexels.com/photo/freshly-baked-swedish-cinnamon-buns-on-tray-30546464/ | Freshly Baked Swedish Cinnamon Buns on Tray |
+| 534aa509c1.jpg | https://www.pexels.com/photo/golden-croissant-on-white-plate-minimalist-food-photography-30110688/ | Golden Croissant on White Plate - Minimalist Food Photography |
+| 0a90e7ad1e.jpg | https://www.pexels.com/photo/whole-grain-seeded-rye-bread-on-wooden-surface-33988117/ | Whole Grain Seeded Rye Bread on Wooden Surface |
+| 1b62ce60e1.jpg | https://www.pexels.com/photo/cinnamon-rolls-with-icing-5507698/ | Cinnamon Rolls with Icing  |
+| 5d93ba901d.jpg | https://www.pexels.com/photo/crusty-artisan-sourdough-bread-on-wooden-board-36930978/ | Crusty Artisan Sourdough Bread on Wooden Board |
+| 7da0df3cc0.jpg | https://www.pexels.com/photo/a-person-kneading-a-dough-6996211/ | A Person Kneading a Dough |
+| 513b61191f.jpg | https://www.pexels.com/photo/hands-kneading-dough-on-floured-surface-28907096/ | Hands Kneading Dough on Floured Surface |
+| 9d4f5c66d2.jpg | https://www.pexels.com/photo/freshly-baked-almond-croissants-on-tray-37888519/ | Freshly Baked Almond Croissants on Tray |
+| 4af13961bb.jpg | https://www.pexels.com/photo/a-variety-of-breads-and-pastries-on-a-glass-display-counter-7405059/ | A Variety of Breads and Pastries on a Glass Display Counter |
+| 20526cb1a8.jpg | https://www.pexels.com/photo/delicious-takeaway-breakfast-box-with-assorted-pastries-37324433/ | Delicious Takeaway Breakfast Box with Assorted Pastries |
+| 6dd470d384.jpg | https://www.pexels.com/photo/pastries-in-white-box-13126952/ | Pastries in White Box |
+| 1c6cb0d2a5.jpg | https://www.pexels.com/photo/delicious-bakery-pastries-on-display-29548447/ | Delicious Bakery Pastries on Display |
+
+## Video
+
+- 3-bakehouse.html hero clip: https://www.pexels.com/video/cakes-in-slow-motion-28350374/ (Pexels, free to use).
+- 2-brasserie.html hero clip: Pexels stock clip (chef plating at a counter). Page URL being added.
